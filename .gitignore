@@ -1,0 +1,21 @@
+# secrets / runtime keys — NEVER commit
+*.wrapped.json
+dek.wrapped.json
+*.key
+*.pem
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+# local nedb data dirs created during testing
+chrono-data/
+nedb-data/
+*.log
+# local-only push helper (uses injected creds, not shipped source)
+push_beacon.py
